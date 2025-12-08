@@ -22,3 +22,9 @@ A solução também pode ser útil para **negócios do mundo real**, como papela
 
 Por fim, a plataforma pode atuar como uma **rede de troca entre instituições**, não apenas de materiais, mas também de projetos e conhecimento. Por exemplo, uma escola que já possua estrutura e know-how para montar uma **rádio estudantil** pode, por meio da aplicação, entrar em contato com outra instituição interessada em implementar um projeto semelhante. A primeira escola pode compartilhar sua experiência, orientações e até recursos excedentes, enquanto a segunda recebe apoio para colocar a iniciativa em prática. Dessa forma, nossa solução contribui para um uso mais sustentável dos recursos, incentiva o reaproveitamento de materiais e fortalece iniciativas educacionais e comunitárias no mundo real.
 
+### Tecnologias Utilizadas
+
+- [Python 3.x](https://www.python.org/) — linguagem utilizada no backend da aplicação.
+- [Git](https://git-scm.com/) — controle de versão do código-fonte.
+- [GitHub](https://github.com/) — hospedagem do repositório e colaboração entre os membros do time.
+- [VS Code](https://code.visualstudio.com/) — editor de código utilizado no desenvolvimento.
