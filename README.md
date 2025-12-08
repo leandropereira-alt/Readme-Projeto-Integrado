@@ -1,1 +1,24 @@
-# Readme-Projeto-Integrado
+# EducaSolidario
+
+EducaSolidario é uma aplicação web voltada para a **doação e o reaproveitamento de materiais escolares** e para o fortalecimento de **projetos educacionais e comunitários**.
+
+Na plataforma, **instituições** (como escolas, ONGs e projetos sociais) podem se cadastrar, divulgar suas **necessidades de materiais** e apresentar **projetos** como hortas comunitárias escolares, minicursos de reaproveitamento de materiais, oficinas e outras iniciativas. Já a **população em geral** pode acessar essas informações, conhecer os projetos e:
+
+- realizar doações de materiais escolares;
+- entrar em contato com a instituição de interesse;
+- apoiar iniciativas que promovam educação, sustentabilidade e inclusão social.
+
+Além disso, a plataforma também permite que **instituições troquem recursos entre si**, facilitando o reaproveitamento de materiais e a construção de uma rede colaborativa.
+
+## Possíveis usos da nossa solução
+
+Um primeiro uso seria por **famílias em situação de vulnerabilidade socioeconômica** que têm dificuldade para comprar materiais escolares para crianças e adolescentes. Por meio da plataforma, essas famílias podem encontrar instituições próximas que recebem doações de mochilas, cadernos, lápis, livros e outros itens, facilitando o acesso a recursos básicos para a permanência na escola.
+
+Do lado das **instituições de ensino, ONGs e projetos sociais**, a aplicação pode ser usada para organizar e divulgar suas demandas de forma clara. Uma escola, por exemplo, pode cadastrar um projeto de *horta comunitária escolar* ou de *minicurso de reaproveitamento de materiais*, especificando os materiais necessários (ferramentas, sementes, materiais recicláveis, etc.). Assim, pessoas da comunidade e outras instituições conseguem visualizar essas necessidades e direcionar suas doações ou apoio de maneira mais eficiente.
+
+Como se trata de um **projeto universitário**, a solução também pode ser utilizada por **laboratórios, grupos de pesquisa e projetos de extensão** que atuam junto a escolas em situação de vulnerabilidade. Um laboratório universitário que tenha uma linha de atuação com escolas públicas, por exemplo, pode utilizar a aplicação para cadastrar as escolas parceiras, mapear suas necessidades e divulgar projetos em andamento. Nesse cenário, o laboratório funciona como uma ponte entre a universidade, as escolas e potenciais doadores, centralizando informações e facilitando a articulação das ações.
+
+A solução também pode ser útil para **negócios do mundo real**, como papelarias, gráficas e empresas que lidam com estoques de material escolar. Esses estabelecimentos poderiam utilizar a plataforma para doar materiais excedentes, coleções antigas ou itens próximos ao fim de linha, reduzindo desperdícios e fortalecendo sua responsabilidade social. Além disso, a participação da empresa nesses projetos pode gerar visibilidade positiva e aproximação com a comunidade local.
+
+Por fim, a plataforma pode atuar como uma **rede de troca entre instituições**, não apenas de materiais, mas também de projetos e conhecimento. Por exemplo, uma escola que já possua estrutura e know-how para montar uma **rádio estudantil** pode, por meio da aplicação, entrar em contato com outra instituição interessada em implementar um projeto semelhante. A primeira escola pode compartilhar sua experiência, orientações e até recursos excedentes, enquanto a segunda recebe apoio para colocar a iniciativa em prática. Dessa forma, nossa solução contribui para um uso mais sustentável dos recursos, incentiva o reaproveitamento de materiais e fortalece iniciativas educacionais e comunitárias no mundo real.
+
